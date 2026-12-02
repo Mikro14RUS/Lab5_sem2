@@ -26,5 +26,4 @@ make test
 ./cave --mode gui
 ```
 
-Подробности: [C++/README.md](C++/README.md). Разбор архитектуры, ООП,
-паттернов и ответы на теоретические вопросы: [C++/CODE_EXPLANATION.md](C++/CODE_EXPLANATION.md).
+Подробности: [C++/README.md](C++/README.md).
